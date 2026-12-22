@@ -1,0 +1,94 @@
+jalur,akreditasi_sekolah,penerima_beasiswa,is_3T,n,persen_tepat_waktu
+Mandiri,A,Beasiswa ITB,False,101,0.4455
+Mandiri,A,Beasiswa ITB,True,4,0.25
+Mandiri,A,Beasiswa lain,False,89,0.5056
+Mandiri,A,Beasiswa lain,True,2,0.0
+Mandiri,A,KIP-K,False,134,0.3806
+Mandiri,A,KIP-K,True,8,0.25
+Mandiri,A,Tidak,False,2069,0.4171
+Mandiri,A,Tidak,True,80,0.35
+Mandiri,B,Beasiswa ITB,False,57,0.4211
+Mandiri,B,Beasiswa ITB,True,1,1.0
+Mandiri,B,Beasiswa lain,False,59,0.3898
+Mandiri,B,Beasiswa lain,True,1,0.0
+Mandiri,B,KIP-K,False,65,0.3385
+Mandiri,B,KIP-K,True,7,0.5714
+Mandiri,B,Tidak,False,1049,0.3718
+Mandiri,B,Tidak,True,32,0.3438
+Mandiri,Belum,Beasiswa ITB,False,4,0.25
+Mandiri,Belum,Beasiswa lain,False,6,0.3333
+Mandiri,Belum,KIP-K,False,30,0.4667
+Mandiri,Belum,KIP-K,True,4,0.25
+Mandiri,Belum,Tidak,False,123,0.2358
+Mandiri,Belum,Tidak,True,8,0.25
+Mandiri,C,Beasiswa ITB,False,23,0.4348
+Mandiri,C,Beasiswa ITB,True,1,0.0
+Mandiri,C,Beasiswa lain,False,20,0.35
+Mandiri,C,Beasiswa lain,True,1,1.0
+Mandiri,C,KIP-K,False,72,0.3889
+Mandiri,C,KIP-K,True,7,0.4286
+Mandiri,C,Tidak,False,302,0.3146
+Mandiri,C,Tidak,True,8,0.375
+SNBP,A,Beasiswa ITB,False,334,0.515
+SNBP,A,Beasiswa ITB,True,22,0.6818
+SNBP,A,Beasiswa lain,False,316,0.6139
+SNBP,A,Beasiswa lain,True,19,0.6316
+SNBP,A,KIP-K,False,696,0.5532
+SNBP,A,KIP-K,True,65,0.6154
+SNBP,A,Tidak,False,6930,0.5678
+SNBP,A,Tidak,True,252,0.5556
+SNBP,B,Beasiswa ITB,False,170,0.4941
+SNBP,B,Beasiswa ITB,True,7,0.5714
+SNBP,B,Beasiswa lain,False,191,0.5602
+SNBP,B,Beasiswa lain,True,6,0.3333
+SNBP,B,KIP-K,False,372,0.5242
+SNBP,B,KIP-K,True,36,0.6944
+SNBP,B,Tidak,False,3660,0.5243
+SNBP,B,Tidak,True,134,0.4925
+SNBP,Belum,Beasiswa ITB,False,24,0.5417
+SNBP,Belum,Beasiswa ITB,True,1,1.0
+SNBP,Belum,Beasiswa lain,False,22,0.5909
+SNBP,Belum,Beasiswa lain,True,2,1.0
+SNBP,Belum,KIP-K,False,115,0.4957
+SNBP,Belum,KIP-K,True,3,0.6667
+SNBP,Belum,Tidak,False,378,0.4709
+SNBP,Belum,Tidak,True,19,0.5263
+SNBP,C,Beasiswa ITB,False,48,0.5417
+SNBP,C,Beasiswa ITB,True,2,1.0
+SNBP,C,Beasiswa lain,False,59,0.4915
+SNBP,C,KIP-K,False,276,0.4746
+SNBP,C,KIP-K,True,26,0.5
+SNBP,C,Tidak,False,1052,0.4686
+SNBP,C,Tidak,True,40,0.5
+SNBT,A,Beasiswa ITB,False,274,0.6022
+SNBT,A,Beasiswa ITB,True,8,0.5
+SNBT,A,Beasiswa lain,False,288,0.5833
+SNBT,A,Beasiswa lain,True,11,0.3636
+SNBT,A,KIP-K,False,537,0.5475
+SNBT,A,KIP-K,True,57,0.6842
+SNBT,A,Tidak,False,5609,0.5809
+SNBT,A,Tidak,True,203,0.5714
+SNBT,B,Beasiswa ITB,False,149,0.5168
+SNBT,B,Beasiswa ITB,True,6,0.6667
+SNBT,B,Beasiswa lain,False,151,0.4901
+SNBT,B,Beasiswa lain,True,2,1.0
+SNBT,B,KIP-K,False,309,0.5146
+SNBT,B,KIP-K,True,30,0.3667
+SNBT,B,Tidak,False,2983,0.5327
+SNBT,B,Tidak,True,102,0.451
+SNBT,Belum,Beasiswa ITB,False,13,0.5385
+SNBT,Belum,Beasiswa ITB,True,1,0.0
+SNBT,Belum,Beasiswa lain,False,20,0.3
+SNBT,Belum,Beasiswa lain,True,3,0.3333
+SNBT,Belum,KIP-K,False,98,0.4286
+SNBT,Belum,KIP-K,True,7,0.4286
+SNBT,Belum,Tidak,False,302,0.5199
+SNBT,Belum,Tidak,True,16,0.4375
+SNBT,C,Beasiswa ITB,False,49,0.4694
+SNBT,C,Beasiswa ITB,True,2,0.5
+SNBT,C,Beasiswa lain,False,34,0.5588
+SNBT,C,Beasiswa lain,True,1,0.0
+SNBT,C,KIP-K,False,205,0.5171
+SNBT,C,KIP-K,True,12,0.4167
+SNBT,C,Tidak,False,771,0.4864
+SNBT,C,Tidak,True,23,0.4348
