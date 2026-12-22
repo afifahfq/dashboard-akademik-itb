@@ -1,0 +1,51 @@
+kode_prodi,nama_prodi,kode_fakultas,kode_unit,nama_fakultas,kuota_per_tahun,kesulitan,peminat,peminatan_langsung,status_verifikasi
+101,Matematika,FMIPA,FMIPA-M,Fakultas Matematika dan Ilmu Pengetahuan Alam,126,0.35,0.35,False,unit: SNBP 2025; prodi: asumsi
+102,Aktuaria,FMIPA,FMIPA-M,Fakultas Matematika dan Ilmu Pengetahuan Alam,63,0.3,0.45,False,unit: SNBP 2025; prodi: asumsi
+103,Fisika,FMIPA,FMIPA-IPA,Fakultas Matematika dan Ilmu Pengetahuan Alam,137,0.45,0.3,True,unit: SNBP 2025; prodi: asumsi
+104,Astronomi,FMIPA,FMIPA-IPA,Fakultas Matematika dan Ilmu Pengetahuan Alam,61,0.35,0.25,True,unit: SNBP 2025; prodi: asumsi
+105,Kimia,FMIPA,FMIPA-IPA,Fakultas Matematika dan Ilmu Pengetahuan Alam,137,0.3,0.35,True,unit: SNBP 2025; prodi: asumsi
+111,Biologi,SITH,SITH-S,Sekolah Ilmu dan Teknologi Hayati,74,0.0,0.4,False,unit: SNBP 2025; prodi: asumsi
+112,Mikrobiologi,SITH,SITH-S,Sekolah Ilmu dan Teknologi Hayati,49,0.0,0.3,False,unit: SNBP 2025; prodi: asumsi
+113,Rekayasa Hayati,SITH,SITH-R,Sekolah Ilmu dan Teknologi Hayati,107,0.1,0.45,False,unit: SNBP 2025; prodi: asumsi
+114,Rekayasa Pertanian,SITH,SITH-R,Sekolah Ilmu dan Teknologi Hayati,89,-0.1,0.3,False,unit: SNBP 2025; prodi: asumsi
+115,Rekayasa Kehutanan,SITH,SITH-R,Sekolah Ilmu dan Teknologi Hayati,71,-0.1,0.25,False,unit: SNBP 2025; prodi: asumsi
+116,Teknologi Pascapanen,SITH,SITH-R,Sekolah Ilmu dan Teknologi Hayati,71,-0.1,0.2,False,unit: SNBP 2025; prodi: asumsi
+121,Sains dan Teknologi Farmasi,SF,SF,Sekolah Farmasi,110,0.1,0.55,False,unit: SNBP 2025; prodi: asumsi
+122,Farmasi Klinik dan Komunitas,SF,SF,Sekolah Farmasi,55,0.0,0.45,False,unit: SNBP 2025; prodi: asumsi
+131,Teknik Geologi,FITB,FITB,Fakultas Ilmu dan Teknologi Kebumian,181,0.25,0.55,False,unit: SNBP 2025; prodi: asumsi
+132,Teknik Geodesi dan Geomatika,FITB,FITB,Fakultas Ilmu dan Teknologi Kebumian,136,0.0,0.4,False,unit: SNBP 2025; prodi: asumsi
+133,Meteorologi,FITB,FITB,Fakultas Ilmu dan Teknologi Kebumian,75,0.1,0.25,True,unit: SNBP 2025; prodi: asumsi
+134,Oseanografi,FITB,FITB,Fakultas Ilmu dan Teknologi Kebumian,75,0.0,0.25,True,unit: SNBP 2025; prodi: asumsi
+141,Teknik Perminyakan,FTTM,FTTM,Fakultas Teknik Pertambangan dan Perminyakan,134,0.3,0.65,False,unit: SNBP 2025; prodi: asumsi
+142,Teknik Pertambangan,FTTM,FTTM,Fakultas Teknik Pertambangan dan Perminyakan,149,0.15,0.5,False,unit: SNBP 2025; prodi: asumsi
+143,Teknik Geofisika,FTTM,FTTM,Fakultas Teknik Pertambangan dan Perminyakan,119,0.35,0.45,True,unit: SNBP 2025; prodi: asumsi
+144,Teknik Metalurgi,FTTM,FTTM,Fakultas Teknik Pertambangan dan Perminyakan,90,0.2,0.3,False,unit: SNBP 2025; prodi: asumsi
+151,Teknik Kimia,FTI,FTI-SP,Fakultas Teknologi Industri,170,0.3,0.7,False,unit: SNBP 2025; prodi: asumsi
+152,Teknik Fisika,FTI,FTI-SP,Fakultas Teknologi Industri,110,0.35,0.6,True,unit: SNBP 2025; prodi: asumsi
+153,Teknik Bioenergi dan Kemurgi,FTI,FTI-SP,Fakultas Teknologi Industri,61,0.1,0.35,True,unit: SNBP 2025; prodi: asumsi
+154,Teknik Pangan,FTI,FTI-SP,Fakultas Teknologi Industri,73,0.0,0.45,False,unit: SNBP 2025; prodi: asumsi
+155,Teknik Industri,FTI,FTI-RI,Fakultas Teknologi Industri,92,0.0,0.8,False,unit: SNBP 2025; prodi: asumsi
+156,Manajemen Rekayasa,FTI,FTI-RI,Fakultas Teknologi Industri,46,-0.1,0.55,False,unit: SNBP 2025; prodi: asumsi
+161,Teknik Mesin,FTMD,FTMD,Fakultas Teknik Mesin dan Dirgantara,143,0.2,0.75,False,unit: SNBP 2025; prodi: asumsi
+162,Teknik Dirgantara,FTMD,FTMD,Fakultas Teknik Mesin dan Dirgantara,95,0.35,0.7,False,unit: SNBP 2025; prodi: asumsi
+163,Teknik Material,FTMD,FTMD,Fakultas Teknik Mesin dan Dirgantara,67,0.2,0.4,True,unit: SNBP 2025; prodi: asumsi
+171,Teknik Sipil,FTSL,FTSL-SI,Fakultas Teknik Sipil dan Lingkungan,166,0.15,0.75,False,unit: SNBP 2025; prodi: asumsi
+172,Teknik Kelautan,FTSL,FTSL-SI,Fakultas Teknik Sipil dan Lingkungan,62,0.1,0.35,False,unit: SNBP 2025; prodi: asumsi
+173,Teknik dan Pengelolaan Sumber Daya Air,FTSL,FTSL-SI,Fakultas Teknik Sipil dan Lingkungan,62,0.1,0.35,False,unit: SNBP 2025; prodi: asumsi
+174,Teknik Lingkungan,FTSL,FTSL-L,Fakultas Teknik Sipil dan Lingkungan,120,0.0,0.5,False,unit: SNBP 2025; prodi: asumsi
+175,Rekayasa Infrastruktur Lingkungan,FTSL,FTSL-L,Fakultas Teknik Sipil dan Lingkungan,67,0.1,0.3,False,unit: SNBP 2025; prodi: asumsi
+181,Arsitektur,SAPPK,SAPPK,"Sekolah Arsitektur, Perencanaan dan Pengembangan Kebijakan",137,-0.1,0.75,False,unit: SNBP 2025; prodi: asumsi
+182,Perencanaan Wilayah dan Kota,SAPPK,SAPPK,"Sekolah Arsitektur, Perencanaan dan Pengembangan Kebijakan",114,-0.2,0.55,True,unit: SNBP 2025; prodi: asumsi
+191,Desain Interior,FSRD,FSRD,Fakultas Seni Rupa dan Desain,62,-0.2,0.45,False,unit: SNBP 2025; prodi: asumsi
+192,Desain Produk,FSRD,FSRD,Fakultas Seni Rupa dan Desain,87,-0.2,0.6,False,unit: SNBP 2025; prodi: asumsi
+193,Desain Komunikasi Visual,FSRD,FSRD,Fakultas Seni Rupa dan Desain,99,-0.2,0.7,False,unit: SNBP 2025; prodi: asumsi
+194,Seni Rupa,FSRD,FSRD,Fakultas Seni Rupa dan Desain,74,-0.3,0.35,False,unit: SNBP 2025; prodi: asumsi
+195,Kriya,FSRD,FSRD,Fakultas Seni Rupa dan Desain,50,-0.3,0.3,False,unit: SNBP 2025; prodi: asumsi
+201,Teknik Elektro,STEI,STEI-R,Sekolah Teknik Elektro dan Informatika,100,0.3,0.85,False,unit: SNBP 2025; prodi: asumsi
+202,Teknik Informatika,STEI,STEI-K,Sekolah Teknik Elektro dan Informatika,142,0.2,1.0,False,unit: SNBP 2025; prodi: asumsi
+203,Teknik Tenaga Listrik,STEI,STEI-R,Sekolah Teknik Elektro dan Informatika,38,0.25,0.45,False,unit: SNBP 2025; prodi: asumsi
+204,Teknik Telekomunikasi,STEI,STEI-R,Sekolah Teknik Elektro dan Informatika,56,0.3,0.65,False,unit: SNBP 2025; prodi: asumsi
+205,Sistem dan Teknologi Informasi,STEI,STEI-K,Sekolah Teknik Elektro dan Informatika,80,0.1,0.9,False,unit: SNBP 2025; prodi: asumsi
+206,Teknik Biomedis,STEI,STEI-R,Sekolah Teknik Elektro dan Informatika,38,0.2,0.6,False,unit: SNBP 2025; prodi: asumsi
+211,Manajemen,SBM,SBM,Sekolah Bisnis dan Manajemen,111,-0.2,0.95,False,unit: SNBP 2025; prodi: asumsi
+212,Kewirausahaan,SBM,SBM,Sekolah Bisnis dan Manajemen,74,-0.3,0.7,True,unit: SNBP 2025; prodi: asumsi
